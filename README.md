@@ -1,4 +1,4 @@
-# Sendpaper for Codex, Muse Code, Claude and Cursor
+# Sendpaper for Codex, Muse Code, Claude, Cursor and Gemini CLI
 
 Mail real postcards and letters from your agent. The agent drafts the mail and gets back a print preview and a Stripe checkout link. Nothing is mailed until it's paid, by you or by your agent with your approval, and a person reviews every piece before it's printed and sent via USPS First-Class (US addresses only).
 
@@ -26,6 +26,11 @@ codex plugin marketplace add ryan-tish/sendpaper-plugin
 **Cursor plugin** (MCP server plus the `send-mail` skill): install Sendpaper from the Cursor Marketplace. **Cursor (MCP only):** add to `~/.cursor/mcp.json`:
 ```json
 { "mcpServers": { "sendpaper": { "url": "https://sendmypaper.com/mcp" } } }
+```
+
+**Gemini CLI extension** (MCP server plus the `GEMINI.md` instructions):
+```
+gemini extensions install https://github.com/ryan-tish/sendpaper-plugin
 ```
 
 ## Tools

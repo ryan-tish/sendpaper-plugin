@@ -1,0 +1,12 @@
+{
+  "name": "sendpaper",
+  "version": "1.0.0",
+  "description": "Mail real postcards and letters, including USPS Certified Mail, to US addresses. You approve and pay; Sendpaper prints and mails.",
+  "mcpServers": {
+    "sendpaper": {
+      "httpUrl": "https://sendmypaper.com/mcp",
+      "description": "Sendpaper: print and mail postcards and letters via USPS. Every order returns a preview and a checkout link; nothing is mailed until it's paid."
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
