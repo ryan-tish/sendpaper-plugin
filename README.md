@@ -23,7 +23,7 @@ codex plugin marketplace add ryan-tish/sendpaper-plugin
 ```
 **Claude Code (MCP only):** `claude mcp add --transport http sendpaper https://sendmypaper.com/mcp`
 
-**Cursor plugin** (MCP server plus the `send-mail` skill): install Sendpaper from the Cursor Marketplace. **Cursor (MCP only):** add to `~/.cursor/mcp.json`:
+**Cursor:** add to `~/.cursor/mcp.json` (the Cursor Marketplace plugin, which adds the `send-mail` skill, is not listed yet):
 ```json
 { "mcpServers": { "sendpaper": { "url": "https://sendmypaper.com/mcp" } } }
 ```
