@@ -28,6 +28,12 @@ codex plugin marketplace add ryan-tish/sendpaper-plugin
 { "mcpServers": { "sendpaper": { "url": "https://sendmypaper.com/mcp" } } }
 ```
 
+**Cline:** it's a remote server, so there's nothing to clone, build or configure, and no API key. Open Cline → MCP Servers → Configure (or edit `cline_mcp_settings.json`) and add:
+```json
+{ "mcpServers": { "sendpaper": { "type": "streamableHttp", "url": "https://sendmypaper.com/mcp", "disabled": false } } }
+```
+Then ask Cline to call `get_pricing` to check the connection.
+
 **Gemini CLI extension** (MCP server plus the `GEMINI.md` instructions):
 ```
 gemini extensions install https://github.com/ryan-tish/sendpaper-plugin
