@@ -19,7 +19,7 @@ codex plugin marketplace add ryan-tish/sendpaper-plugin
 **Claude Code plugin** (MCP server plus the `send-mail` skill):
 ```
 /plugin marketplace add ryan-tish/sendpaper-plugin
-/plugin install sendpaper@sendpaper
+/plugin install sendmypaper@sendpaper
 ```
 **Claude Code (MCP only):** `claude mcp add --transport http sendpaper https://sendmypaper.com/mcp`
 
