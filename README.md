@@ -46,6 +46,20 @@ Send the same postcard or letter to up to 25 people with one payment: pass `reci
 
 Agents can pay with a Stripe shared payment token you approve (via Stripe Link). See https://docs.sendmypaper.com/guides/agent-payments.
 
+## Guides
+
+- [Can AI send mail?](https://sendmypaper.com/can-ai-send-mail) How Claude, ChatGPT and other agents send real postcards and letters
+- [What is certified mail?](https://sendmypaper.com/what-is-certified-mail) What it proves and when to use it
+- [How to send certified mail](https://sendmypaper.com/how-to-send-certified-mail) At the post office, with a printed label, or online
+- [Certified mail vs. return receipt](https://sendmypaper.com/certified-mail-vs-return-receipt)
+- [Certified mail labels](https://sendmypaper.com/certified-mail-labels) PS Form 3800 and printing your own
+- [How to cancel a membership or contract by mail](https://sendmypaper.com/cancellation-letter-by-mail)
+- [Gym cancellation laws by state](https://sendmypaper.com/gym-cancellation-laws-by-state)
+- [Send a letter to the US from abroad](https://sendmypaper.com/send-a-letter-to-the-us-from-abroad)
+- [Small claims evidence packet](https://sendmypaper.com/small-claims-evidence-packet)
+
+Comparisons: [Lob](https://sendmypaper.com/compare/lob) · [Mailform](https://sendmypaper.com/compare/mailform) · [LetterStream](https://sendmypaper.com/compare/letterstream) · [Stamps.com](https://sendmypaper.com/compare/stamps-com) · [Touchnote](https://sendmypaper.com/compare/touchnote) · [MyPostcard](https://sendmypaper.com/compare/mypostcard) · [All guides](https://sendmypaper.com/guides)
+
 Website: https://sendmypaper.com · Docs: https://docs.sendmypaper.com · Support: support@sendmypaper.com · [Content policy](https://sendmypaper.com/content-policy)
 
 License: MIT
