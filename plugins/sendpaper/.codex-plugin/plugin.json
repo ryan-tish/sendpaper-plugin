@@ -1,6 +1,6 @@
 {
   "name": "sendpaper",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "description": "Print and mail real postcards and letters to US addresses via USPS First-Class. The agent drafts the mail and shows an exact print preview; you pay on Sendpaper's checkout page, or approve a one-time Stripe Link payment.",
   "author": {
     "name": "Sendpaper",
@@ -42,7 +42,9 @@
     "websiteURL": "https://sendmypaper.com",
     "privacyPolicyURL": "https://sendmypaper.com/privacy",
     "termsOfServiceURL": "https://sendmypaper.com/terms",
-    "supportURL": "https://docs.sendmypaper.com/guides/faq"
+    "supportURL": "https://docs.sendmypaper.com/guides/faq",
+    "logo": "./.claude-plugin/icon.png",
+    "composerIcon": "./.claude-plugin/icon.png"
   },
   "extensions": {
     "com.openai": {

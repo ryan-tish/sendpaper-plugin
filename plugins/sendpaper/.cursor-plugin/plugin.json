@@ -1,6 +1,6 @@
 {
   "name": "sendpaper",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "description": "Print and mail real postcards and letters to US addresses via USPS First-Class, or letters by USPS Certified Mail with tracking. The agent drafts the mail, shows an exact print preview, and you pay on Sendpaper's checkout or approve a one-time Stripe Link payment.",
   "author": {
     "name": "Sendpaper",
@@ -18,5 +18,6 @@
     "certified-mail"
   ],
   "skills": "skills/",
-  "mcpServers": ".mcp.json"
+  "mcpServers": ".mcp.json",
+  "logo": ".claude-plugin/icon.png"
 }
