@@ -1,6 +1,6 @@
 {
-  "name": "sendmypaper",
-  "version": "1.0.9",
+  "name": "sendpaper-mail",
+  "version": "1.0.10",
   "icon": "./.claude-plugin/icon.png",
   "description": "Print and mail real postcards and letters to US addresses via USPS First-Class, or letters by USPS Certified Mail with tracking. Claude drafts the mail, shows an exact print preview, and you pay on Sendpaper's checkout or approve a one-time Stripe Link payment.",
   "author": {
