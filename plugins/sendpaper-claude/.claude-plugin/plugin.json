@@ -1,0 +1,22 @@
+{
+  "name": "sendpaper-mail",
+  "version": "1.0.14",
+  "description": "Print and mail real postcards and letters to US addresses via USPS First-Class, or letters by USPS Certified Mail with tracking. Claude drafts the mail, shows an exact print preview, and you pay on Sendpaper's checkout or approve a one-time Stripe Link payment.",
+  "author": {
+    "name": "Sendpaper",
+    "url": "https://sendmypaper.com"
+  },
+  "homepage": "https://sendmypaper.com",
+  "privacyPolicyUrl": "https://sendmypaper.com/privacy",
+  "termsOfServiceUrl": "https://sendmypaper.com/terms",
+  "supportUrl": "https://docs.sendmypaper.com/guides/faq",
+  "repository": "https://github.com/ryan-tish/sendpaper-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mail",
+    "postcard",
+    "letter",
+    "print",
+    "usps"
+  ]
+}

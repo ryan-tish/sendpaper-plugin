@@ -15,7 +15,7 @@ Use these as a model for tone and structure, not as fixed text.
 ## After `create_postcard` succeeds (no payment token available)
 
 > Done. Here's exactly what will print: [preview](preview_url).
-> Pay $2.39 here to send it (that includes your first-order discount): [checkout](checkout_url). Nothing is mailed until it's paid. After that, a person checks it and it's usually in the mail within one business day.
+> Pay $2.99 here to send it: [checkout](checkout_url). Nothing is mailed until it's paid. After that, a person checks it and it's usually in the mail within one business day.
 
 ## After creating a group with `recipients`
 
@@ -24,7 +24,7 @@ Use these as a model for tone and structure, not as fixed text.
 
 ## After `pay_order` succeeds
 
-> Paid. Your postcard to Dana Kim is in the print queue and usually goes out within one business day; First-Class mail typically takes 3 to 5 days. Track it here: [order](order_url).
+> Paid. Your postcard to Dana Kim is in the print queue and usually goes out within one business day; First-Class mail typically takes 1 to 5 business days. Track it here: [order](order_url).
 
 ## Missing details
 

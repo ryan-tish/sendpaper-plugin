@@ -11,9 +11,9 @@
   "plugins": [
     {
       "name": "sendpaper-mail",
-      "source": "./plugins/sendpaper",
+      "source": "./plugins/sendpaper-claude",
       "description": "Print and mail real postcards and letters to US addresses via USPS First-Class, with an exact print preview. Pay on Sendpaper's checkout or approve a one-time Stripe Link payment.",
-      "version": "1.0.13",
+      "version": "1.0.14",
       "category": "productivity",
       "homepage": "https://sendmypaper.com",
       "license": "MIT"
