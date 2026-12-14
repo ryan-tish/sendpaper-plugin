@@ -6,6 +6,6 @@ Ask in plain words, for example: "Mail a thank-you postcard to Dana Kim, 12 Oak 
 
 Tools: `get_pricing`, `create_postcard`, `create_letter`, `pay_order`, `get_order`, `cancel_order`. The plugin holds no secrets, and the Sendpaper server needs no sign-in.
 
-Money moves only with your approval: a one-time Stripe Link payment you approve for that amount, or a checkout page you pay yourself. A person reviews every piece before it is printed.
+Money moves only with your approval: a one-time Stripe payment you approve for that amount, or a checkout page you pay yourself. A person reviews every piece before it is printed.
 
 License: MIT
