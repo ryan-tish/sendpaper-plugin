@@ -32,6 +32,8 @@
       "Check order status",
       "Cancel unpaid orders"
     ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
     "brandColor": "#0F7A52",
     "brandColorDark": "#4FD1A1",
     "defaultPrompt": [
